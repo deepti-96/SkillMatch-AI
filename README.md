@@ -2,7 +2,7 @@
 
 **Intelligent Multi-Agent Career Page System for Automated Role Matching and Skill Gap Mining**
 
-> CSE-572 Data Mining — Spring 2026 | Arizona State University | Group 36
+> CSE-572 Data Mining - Spring 2026 | Arizona State University | Group 36
 
 ---
 
@@ -75,9 +75,9 @@ The pipeline is evaluated against a TF-IDF baseline across Precision@K metrics. 
 The system includes 25 hand-crafted job descriptions across 10 IT categories:
 
 ### Senior / Mid-Level Roles (jd-001 to jd-018)
-Java Developer, Python Developer, Web Developer, ETL Developer, Business Analyst, DBA, Network/Systems Admin, DevOps, Business Intelligence, and Recruiter — two roles per category.
+Java Developer, Python Developer, Web Developer, ETL Developer, Business Analyst, DBA, Network/Systems Admin, DevOps, Business Intelligence, and Recruiter - two roles per category.
 
-### Intern Roles (jd-019 to jd-025) — Masters-relevant
+### Intern Roles (jd-019 to jd-025) - Masters-relevant
 | ID | Role | Company |
 |---|---|---|
 | jd-019 | Software Engineer Intern | Google |
@@ -94,19 +94,19 @@ Java Developer, Python Developer, Web Developer, ETL Developer, Business Analyst
 
 ### Backend
 - **Python 3.12**
-- **FastAPI** + Uvicorn — REST API server
-- **spaCy** (`en_core_web_sm`) — NLP for resume parsing
-- **scikit-learn** — K-Means clustering, TF-IDF baseline, silhouette scoring
-- **mlxtend** — Apriori association rule mining
-- **pdfplumber** — PDF text extraction
-- **pytesseract** + **Pillow** — OCR for image resume input
-- **scipy** — Kendall Tau, Spearman correlation
+- **FastAPI** + Uvicorn - REST API server
+- **spaCy** (`en_core_web_sm`) - NLP for resume parsing
+- **scikit-learn** - K-Means clustering, TF-IDF baseline, silhouette scoring
+- **mlxtend** - Apriori association rule mining
+- **pdfplumber** - PDF text extraction
+- **pytesseract** + **Pillow** - OCR for image resume input
+- **scipy** - Kendall Tau, Spearman correlation
 
 ### Frontend (pre-built static)
 - **React** + **TypeScript** + **Vite**
 - **Tailwind CSS**
-- **Recharts** — data visualizations
-- **React Query** — API state management
+- **Recharts** - data visualizations
+- **React Query** - API state management
 
 ---
 
@@ -182,7 +182,7 @@ python api.py
 
 ### Access the Frontend
 
-The FastAPI server serves the pre-built frontend automatically — no separate frontend server needed.
+The FastAPI server serves the pre-built frontend automatically - no separate frontend server needed.
 
 1. Make sure the backend is running (`python api.py`)
 2. Open your browser and go to **http://localhost:5000**
@@ -219,11 +219,11 @@ The multi-agent pipeline outperforms the TF-IDF baseline on all Precision@K metr
 | P@3 | **0.249** | 0.200 | +24.5% |
 | P@5 | **0.227** | 0.164 | +38.4% |
 | P@10 | **0.164** | 0.121 | +35.5% |
-| Kendall Tau | 0.413 | — | — |
-| Spearman ρ | 0.519 | — | — |
-| K-Means Silhouette | 0.245 | — | — |
+| Kendall Tau | 0.413 | - | - |
+| Spearman ρ | 0.519 | - | - |
+| K-Means Silhouette | 0.245 | - | - |
 
-Gap validation: recommended skills show ~25% improvement vs. ~2.8% for random skills — a **9× improvement ratio**.
+Gap validation: recommended skills show ~25% improvement vs. ~2.8% for random skills - a **9× improvement ratio**.
 
 ---
 
