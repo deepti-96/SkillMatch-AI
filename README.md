@@ -1,4 +1,4 @@
-# SkillMatch AI 
+# SkillMatch AI
 
 **Intelligent Multi-Agent Career Page System for Automated Role Matching and Skill Gap Mining**
 
